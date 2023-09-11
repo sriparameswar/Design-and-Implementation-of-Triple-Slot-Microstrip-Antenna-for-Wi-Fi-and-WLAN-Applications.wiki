@@ -138,6 +138,8 @@ Summary of Achievements
 This project successfully designed and implemented a Triple Slot Microstrip Antenna optimized for Wi-Fi and WLAN applications. The antenna demonstrated enhanced performance characteristics, including a broader bandwidth, compact size, and improved gain.
 Importance of the Project
 Efficient antennas are essential for the success of Wi-Fi and WLAN technologies, which play a pivotal role in modern wireless communication. This project contributes to the development of antennas that can improve the connectivity experience for users in various settings.
+![image](https://github.com/sriparameswar/Design-and-Implementation-of-Triple-Slot-Microstrip-Antenna-for-Wi-Fi-and-WLAN-Applications/assets/121345900/8f01830f-2af8-4837-ae0b-188be707313b)
+
 ________________________________________
 11. References
 
